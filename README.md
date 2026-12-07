@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Manuel 👋
 
-<!--
-**manu-unter/manu-unter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Staff Engineer at [JetBrains](https://www.jetbrains.com) in Munich.
 
-Here are some ideas to get you started:
+**Now:** a Skia-based renderer for the [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Before:**
+- UI of Fleet and Air. Led our move from an in-house UI framework to Compose.
+- The team behind the [Kotlin Desktop Toolkit](https://github.com/JetBrains/kotlin-desktop-toolkit).
+- Five years as a consultant at Netlight, mostly architecture and full-stack web.
+- Open source: [Revery](https://github.com/revery-ui/revery) and [Onivim 2](https://github.com/onivim/oni2).
+
+[LinkedIn](https://www.linkedin.com/in/manuel-unterhofer)
